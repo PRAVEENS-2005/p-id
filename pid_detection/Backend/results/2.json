@@ -1,0 +1,221 @@
+{
+    "analysis_info": {
+        "image_name": "2.jpg",
+        "analysis_date": "2025-09-14",
+        "analysis_time": "13:31:43",
+        "total_components": 36,
+        "unique_symbol_types": 28
+    },
+    "component_summary": {
+        "Cock Valve": 1,
+        "Pneumatic-Diaphragm Butterfly Valve": 3,
+        "Knife Valve": 1,
+        "BackPressure Regulator": 1,
+        "Hydraulic Operated Ball Valve": 1,
+        "PRV": 1,
+        "Slide Valve": 1,
+        "Rotameter": 1,
+        "Fail Closed Safe Position": 2,
+        "Orifice": 1,
+        "Quarter Turn Valve Double Acting": 1,
+        "Motor Operated Angle Valve": 1,
+        "Gate Valve": 1,
+        "Angle Valve": 1,
+        "Gauge": 1,
+        "Hydraulic Operated Gate Valve": 2,
+        "Globe Valve": 1,
+        "Quarter Turn Valve Spring Acting": 1,
+        "Motor Operated Globe Valve": 1,
+        "Check Valve": 2,
+        "Stop Valve": 1,
+        "Motor Operated Gate Valve": 1,
+        "Motor Operated Diaphragm Valve": 1,
+        "Pressure Regulator": 1,
+        "Diaphragm Valve": 4,
+        "Ball Valve": 1,
+        "Rotary Valve": 1,
+        "Pneumatic-Diaphragm Gate Valve": 1
+    },
+    "components_list": [
+        {
+            "serial_number": 1,
+            "component_name": "Cock Valve",
+            "component_id": "Cock Valve_01"
+        },
+        {
+            "serial_number": 2,
+            "component_name": "Pneumatic-Diaphragm Butterfly Valve",
+            "component_id": "Pneumatic-Diaphragm Butterfly Valve_01"
+        },
+        {
+            "serial_number": 3,
+            "component_name": "Knife Valve",
+            "component_id": "Knife Valve_01"
+        },
+        {
+            "serial_number": 4,
+            "component_name": "BackPressure Regulator",
+            "component_id": "BackPressure Regulator_01"
+        },
+        {
+            "serial_number": 5,
+            "component_name": "Hydraulic Operated Ball Valve",
+            "component_id": "Hydraulic Operated Ball Valve_01"
+        },
+        {
+            "serial_number": 6,
+            "component_name": "PRV",
+            "component_id": "PRV_01"
+        },
+        {
+            "serial_number": 7,
+            "component_name": "Slide Valve",
+            "component_id": "Slide Valve_01"
+        },
+        {
+            "serial_number": 8,
+            "component_name": "Rotameter",
+            "component_id": "Rotameter_01"
+        },
+        {
+            "serial_number": 9,
+            "component_name": "Fail Closed Safe Position",
+            "component_id": "Fail Closed Safe Position_01"
+        },
+        {
+            "serial_number": 10,
+            "component_name": "Orifice",
+            "component_id": "Orifice_01"
+        },
+        {
+            "serial_number": 11,
+            "component_name": "Quarter Turn Valve Double Acting",
+            "component_id": "Quarter Turn Valve Double Acting_01"
+        },
+        {
+            "serial_number": 12,
+            "component_name": "Motor Operated Angle Valve",
+            "component_id": "Motor Operated Angle Valve_01"
+        },
+        {
+            "serial_number": 13,
+            "component_name": "Gate Valve",
+            "component_id": "Gate Valve_01"
+        },
+        {
+            "serial_number": 14,
+            "component_name": "Angle Valve",
+            "component_id": "Angle Valve_01"
+        },
+        {
+            "serial_number": 15,
+            "component_name": "Gauge",
+            "component_id": "Gauge_01"
+        },
+        {
+            "serial_number": 16,
+            "component_name": "Hydraulic Operated Gate Valve",
+            "component_id": "Hydraulic Operated Gate Valve_01"
+        },
+        {
+            "serial_number": 17,
+            "component_name": "Globe Valve",
+            "component_id": "Globe Valve_01"
+        },
+        {
+            "serial_number": 18,
+            "component_name": "Quarter Turn Valve Spring Acting",
+            "component_id": "Quarter Turn Valve Spring Acting_01"
+        },
+        {
+            "serial_number": 19,
+            "component_name": "Hydraulic Operated Gate Valve",
+            "component_id": "Hydraulic Operated Gate Valve_02"
+        },
+        {
+            "serial_number": 20,
+            "component_name": "Motor Operated Globe Valve",
+            "component_id": "Motor Operated Globe Valve_01"
+        },
+        {
+            "serial_number": 21,
+            "component_name": "Check Valve",
+            "component_id": "Check Valve_01"
+        },
+        {
+            "serial_number": 22,
+            "component_name": "Stop Valve",
+            "component_id": "Stop Valve_01"
+        },
+        {
+            "serial_number": 23,
+            "component_name": "Fail Closed Safe Position",
+            "component_id": "Fail Closed Safe Position_02"
+        },
+        {
+            "serial_number": 24,
+            "component_name": "Motor Operated Gate Valve",
+            "component_id": "Motor Operated Gate Valve_01"
+        },
+        {
+            "serial_number": 25,
+            "component_name": "Motor Operated Diaphragm Valve",
+            "component_id": "Motor Operated Diaphragm Valve_01"
+        },
+        {
+            "serial_number": 26,
+            "component_name": "Pressure Regulator",
+            "component_id": "Pressure Regulator_01"
+        },
+        {
+            "serial_number": 27,
+            "component_name": "Diaphragm Valve",
+            "component_id": "Diaphragm Valve_01"
+        },
+        {
+            "serial_number": 28,
+            "component_name": "Check Valve",
+            "component_id": "Check Valve_02"
+        },
+        {
+            "serial_number": 29,
+            "component_name": "Pneumatic-Diaphragm Butterfly Valve",
+            "component_id": "Pneumatic-Diaphragm Butterfly Valve_02"
+        },
+        {
+            "serial_number": 30,
+            "component_name": "Ball Valve",
+            "component_id": "Ball Valve_01"
+        },
+        {
+            "serial_number": 31,
+            "component_name": "Pneumatic-Diaphragm Butterfly Valve",
+            "component_id": "Pneumatic-Diaphragm Butterfly Valve_03"
+        },
+        {
+            "serial_number": 32,
+            "component_name": "Diaphragm Valve",
+            "component_id": "Diaphragm Valve_02"
+        },
+        {
+            "serial_number": 33,
+            "component_name": "Diaphragm Valve",
+            "component_id": "Diaphragm Valve_03"
+        },
+        {
+            "serial_number": 34,
+            "component_name": "Rotary Valve",
+            "component_id": "Rotary Valve_01"
+        },
+        {
+            "serial_number": 35,
+            "component_name": "Pneumatic-Diaphragm Gate Valve",
+            "component_id": "Pneumatic-Diaphragm Gate Valve_01"
+        },
+        {
+            "serial_number": 36,
+            "component_name": "Diaphragm Valve",
+            "component_id": "Diaphragm Valve_04"
+        }
+    ]
+}
